@@ -1,3 +1,21 @@
 {
-    "sqltools.useNodeRuntime": true
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "my-first-db",
+            "database": "${workspaceFolder:python-phase3}/shm-python/dbs/sqlite/db.db"
+        },
+        {
+            "previewLimit": 50,
+            "server": "aws-1-ap-southeast-1.pooler.supabase.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "michelle-pg",
+            "database": "postgres",
+            "username": "postgres.zjysupwbbvduoxgahogy",
+            "password": "Mwkija64$52!"
+        }
+    ]
 }
